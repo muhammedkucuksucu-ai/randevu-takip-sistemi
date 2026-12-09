@@ -14,3 +14,5 @@ Bu proje, Python kullanılarak terminal üzerinden çalışan bir randevu yönet
 1. Gerekli kütüphaneleri yükleyin:
    ```bash
    pip install numpy pandas
+## Veri Yapisi
+Sistem ilk acilista en az 20 ornek kaydi otomatik olarak JSON formatinda olusturur.
